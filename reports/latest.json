@@ -1,0 +1,63 @@
+{
+  "timestamp_utc": "2026-11-06T16:08:57.903035+00:00",
+  "page_count": 10,
+  "base_url": "",
+  "errors": [],
+  "warnings": [
+    "公開URLは未設定です。GitHubの変数 SITE_URL に pages.dev URLを設定可能です（任意）。",
+    "ASP側の審査、成果報酬、利用料金、最新規約は自動検証していません。"
+  ],
+  "pages": [
+    {
+      "file": "about.html",
+      "title": "サイトについて・編集方針｜大人の出会い手帖",
+      "issues": []
+    },
+    {
+      "file": "choose.html",
+      "title": "恋活・婚活・交流、目的別の選び方｜大人の出会い手帖",
+      "issues": []
+    },
+    {
+      "file": "compare.html",
+      "title": "出会いサービスを比較する7つの基準｜大人の出会い手帖",
+      "issues": []
+    },
+    {
+      "file": "contact.html",
+      "title": "お問い合わせ｜大人の出会い手帖",
+      "issues": []
+    },
+    {
+      "file": "fees.html",
+      "title": "無料登録・月額料金・自動更新のチェック｜大人の出会い手帖",
+      "issues": []
+    },
+    {
+      "file": "first-message.html",
+      "title": "初めてのメッセージで大切にしたいこと｜大人の出会い手帖",
+      "issues": []
+    },
+    {
+      "file": "index.html",
+      "title": "大人の恋活・マッチング比較｜大人の出会い手帖",
+      "issues": []
+    },
+    {
+      "file": "policy.html",
+      "title": "広告ポリシー・プライバシーポリシー｜大人の出会い手帖",
+      "issues": []
+    },
+    {
+      "file": "privacy-guide.html",
+      "title": "プロフィール公開範囲と個人情報の守り方｜大人の出会い手帖",
+      "issues": []
+    },
+    {
+      "file": "safety.html",
+      "title": "出会いサービスを安全に利用するために｜大人の出会い手帖",
+      "issues": []
+    }
+  ],
+  "ad_candidates": 9
+}
